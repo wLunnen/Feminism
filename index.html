@@ -1,157 +1,190 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="keywords" content="audio, archive, music, local, underground, artist, album" />
-  <meta name="description" content="A music archive for local artists/projects." />
+  <meta name="keywords" content="corvallis, services, financial, help, need, community, support, assistance, aid, benton, crisis, food, housing, health, addiction, education, vocation, transportation" />
+  <meta name="description" content="A guide to free community support services available to individuals in need in Corvallis, OR." />
   <meta name="author" content="Thomas Wesley Lunnen III">
-  
-  <title>Archive</title>
-  
-  <link rel="icon" type="image/x-icon" href="https://i.postimg.cc/yN8ZpDvB/wild-logo.png">
-
+  <title>Corvallis Based Support (National Included)</title>
+  <link rel="stylesheet" href="styles.css">
+  <!--
   <link rel="stylesheet" href="https://www.w3schools.com/w3css/5/w3.css">
-  <link rel="stylesheet" href="styles/_layout.css">
-  <link rel="stylesheet" href="styles/styles.css">
-  <link rel="stylesheet" href="styles/w3.css">
+  -->
   
+  <link rel="icon" type="image/x-icon" href="https://i.postimg.cc/02xG7FXt/Cv-logo.png">
 </head>
+
 <body>
   <header>
-
-    <!-- Artist Button (left) -->
-    <button class="w3-button w3-xlarge w3-left" style="left: 0;" onclick="openLeftMenu()">
-      &#9776;
-    </button>
-    
-    <!-- Left Sidebar -->
-    <div class="w3-sidebar w3-bar-block w3-card w3-animate-left" style="display:none;" id="leftMenu">
-      <button onclick="closeLeftMenu()" class="w3-bar-item w3-button w3-large">Close &times;</button>
-      <a href="pages/artist.html" class="w3-bar-item w3-button header-button">
-        <img src="https://i.postimg.cc/wj2GDP2d/Profile-Wild.png" alt="Artist Cover" class="round-button-img">
-      </a>
-    </div>
-
-    <!-- Artist Button (right) -->
-    <button class="w3-button w3-xlarge w3-right" style="right: 0;" onclick="openRightMenu()">
-      &#9776;
-    </button>
-
-      <!-- Right Sidebar -->
-    <div class="w3-sidebar w3-bar-block w3-card w3-animate-right" style="display:none;right:0;" id="rightMenu">
-      <button onclick="closeRightMenu()" class="w3-bar-item w3-button w3-large">Close &times;</button>
-      <a href="pages/album.html" class="w3-bar-item w3-button header-button">
-        <img src="https://i.postimg.cc/9M68Wjmy/Sample-1313.png" alt="Album Cover" class="round-button-img">
-      </a>
-    </div>
-
-      <!--
-        <a href="#" class="w3-bar-item w3-button">Link 1</a> 
-        <a href="#" class="w3-bar-item w3-button">Link 2</a> 
-        <div class="w3-dropdown-hover">
-          <button class="w3-button">Dropdown
-            <i class="fa fa-caret-down"></i>
-          </button>
-          <div class="w3-dropdown-content w3-bar-block">
-            <a href="#" class="w3-bar-item w3-button">Link</a>
-            <a href="#" class="w3-bar-item w3-button">Link</a>
-          </div>
-        </div> 
-        <a href="#" class="w3-bar-item w3-button">Link 3</a> 
-      -->
-  
-    <!-- Album Button (right) 
+    <!--
     <button class="w3-button w3-xlarge w3-left" style="right: 0;" onclick="openRightMenu()">
       &#9776;
     </button>
-    -->
     
-    
-    
-    <!-- Venues (????) Carousel 
-    <div class="carousel-container">
-      <div class="carousel">
-        <!-- <img id="carousel-image" src="https://via.placeholder.com/200" alt="carousel image">
-        <a href="album.html" class="header-button">
-          <img id="carousel-image" src="https://i.postimg.cc/MpDsbBtQ/venue1.png" alt="Album Cover" class="round-button-img">
-          <img id="carousel-image" src="https://i.postimg.cc/fTYqyp95/venue2.png" alt="Album Cover" class="round-button-img">
-          <img id="carousel-image" src="https://i.postimg.cc/MZCrWqvv/venue3.png" alt="Album Cover" class="round-button-img">
-          <img id="carousel-image" src="https://i.postimg.cc/MpxPQ50w/venue4.png" alt="Album Cover" class="round-button-img">
-          <img id="carousel-image" src="https://i.postimg.cc/G23q5m75/venue5.png" alt="Album Cover" class="round-button-img">
-        </a>
-    
+    <div class="w3-sidebar w3-bar-block w3-card w3-animate-right" style="display:none;" id="rightMenu">
+        <button onclick="closeRightMenu()" class="w3-bar-item w3-button w3-large">Close &times;</button>
+        <a href="#general">General</a>
+        <a href="#crisis">Crisis</a>
+        <a href="#assault">Assault</a>
+        <a href="#food">Food</a>
+        <a href="#medical">Medical</a>
+        <a href="#addiction">Addiction</a>
+        <a href="#education">Education</a>
+        <a href="#vocation">Vocation</a>
+        <a href="#transportation">Transportation</a>
+        <a href="#utilities">Utilities</a>
+        <a href="#volunteer">Volunteer</a>
+        <a href="https://wlunnen.github.io/Corvallis/locations.html">Locations</a>
+        <a href="https://wlunnen.github.io/Corvallis/resources.html">Resources</a>
+        <a href="https://wlunnen.github.io/WDI/pages/contact.html">Contact</a>
       </div>
-    </div>
-    
       -->
-
-     <!-- Title (center) -->
-    <div class="header-title">
-      <h1>Archive</h1>
-    </div>
     
-    
-    
-  </header>
-
-  <div class="container">
-    
-  <!-- Upload Section -->
-  <div class="upload-section">
-    <h2>Upload Audio</h2>
-    <input type="file" id="audio-file" accept="audio/*">
-    <button onclick="uploadAudio()">Upload</button>
-  </div>
+      <h1>Corvallis, OR</br>Support Services Consolidated</h1>
+    </header>
   
-  <!-- NuBoS Section -->
-  <div class="audio-list">
-    <h2>Your Sound</h2>
-    <ul id="audio-list">
-      <!-- Audio files will be listed here -->
-    </ul>
-  </div>
-  
-  <!-- EsBoS Section -->
-  <!--
-    <div class="master-tracks">
-    <h2>Our Sound</h2>
-    <ul id="master-track-list">
-    -->
-      <!-- Master tracks will be listed here -->
-  <!--  
-  </ul>
-  </div>
-    -->
-  
-  
-  <!-- clear archive -->
-  <button id="self-destruct" onclick="deleteAllAudio()">Delete All Audio Files</button>
-
-    
-  </div>
-   
-
-  <!-- Footer Section -->
-  <footer class="footer">
+  <nav>
+    <a href="https://wlunnen.github.io/Corvallis/resources.html">Resources</a>
     <!--
-    <a href="https://linktr.ee/quarter.puerto">
-      <img src="https://i.postimg.cc/brFqmSVg/linktree-logo.webp" alt="Linktree">
-    </a>
-    <a href="https://wlunnen.github.io/Archive/">
-      <img src="https://i.postimg.cc/yN8ZpDvB/wild-logo.png" alt="Home">
-    </a>
-    <a href="https://unitedmasters.com/wildwes">
-      <img src="https://i.postimg.cc/Dy3zvVrB/united-masters.png" alt="United Masters">
-    </a>
-    </br>
+    <a href="https://wlunnen.github.io/Corvallis/locations.html">Locations</a>
     -->
-    <a>
-      <p>Wild Wes Productions &copy; 2024-<script type="text/javascript">var year = new Date();document.write(year.getFullYear());</script></p>
-    </a>
-  </footer>
+  </nav>
 
-  <script src="functions/functions.js"></script>
+  <section id="general">
+    <h2>General</h2>
+    <div col-sm-4>
+      <ul>
+        <li><a href="https://recoverynetworkoforegon.org/khloud/web/wa/resource?id=68&e=RNXLocation">CHANCE Corvallis</a></li>
+        <li><a href="https://www.corvallisoregon.gov/cd/page/local-assistance-resources">City of Corvallis' Page</a></li>
+        <li><a href="https://www.wecarecorvallis.org">WeCare Corvallis</a></li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="crisis">
+    <h2>Crisis Support</h2>
+    <ul>
+      <li><a href="https://211info.org/">211</a></li>
+      <li><a href="https://988lifeline.org/">988</a></li>
+      <li><a href="https://namior.org/venue/corvallis-community-center/">NAMI</a></li>
+      <li><a href="https://whitebirdclinic.org/">White Bird Clinic</a></li>
+      <li><a href="https://samhealth.org/find-a-location/samaritan-mental-health-corvallis/">Samaritan Mental Health</a></li>
+      <li><a href="https://sheriff.bentoncountyor.gov/crisis-response-team-crt/">Crisis Response Team - Benton County Sheriff's</a></li>
+      <li><a href="https://health.bentoncountyor.gov/crisis-services/">Benton County Mental Health - Counselor of the Day</a></li>
+      <li><a href="https://safestrongoregon.org/mental-emotional-health/">SafeStrong Oregon</a></li>
+      <li><a href="https://counseling.oregonstate.edu/crisis-resources/">OSU Crisis Support</a></li>
+      <li><a href="https://https://health.bentoncountyor.gov/warming-cooling/">Warming/Cooling Centers</a></li>
+    </ul>
+  </section>
+
+  <section id="assault">
+    <h2>Assault Support</h2>
+    <ul>
+      <li><a href="https://hr.oregonstate.edu/sites/hr.oregonstate.edu/files/resources/osu_corvallis_resources.pdf">OSU</a></li>
+      <li><a href="https://rainn.org/resources">RAINN</a></li>
+      <li><a href="https://cardv.org">CardV</a></li>
+    </ul>
+  </section>
+
+  <section id="food">
+    <h2>Food Assistance</h2>
+    <ul>
+      <li><a href="https://www.evch.org/letseat">Let's Eat</a></li>
+      <li><a href="https://www.stvincentdepaulcorvallis.com/food-pantry">St Vincent De Paul</a></li>
+      <li><a href="https://stonesoupcorvallis.org/meal-schedule#times">Stone Soup Corvallis</a></li>
+      <li><a href="https://communityservices.us/linn-benton-food-share/">Linn-Benton Food Share</a></li>
+      <li><a href="https://www.southcorvallisfoodbank.org/">South Corvallis Food Bank</a></li>
+      <li><a href="https://www.tenriversfoodweb.org">Ten Rivers Food Web</a></li>
+      <li><a href="https://corvallisddc.org/en/get-help/#basic-needs">Corvallis Daytime Drop-In Center</a></li>
+    </ul>
+  </section>
+
+  <section id="shelter">
+    <h2>Housing Services</h2>
+      <ul>
+        <li><a href="https://unityshelter.org/">Unity Shelter</a></li>
+        <li><a href="https://www.transitionalhousing.org/li/oxfordhousecorvallis">Corvallis House (Recovery Based Men's Housing)</a></li>
+        <li><a href="https://www.transitionalhousing.org/li/or_97333_oxford-house-ellsbury">Ellsbury House (Recovery Based Men's Housing)</a></li>
+        <li><a href="https://www.transitionalhousing.org/li/or_97330_oxford-house-avery-park">Avery Park House (Recovery Based Women's Housing)</a></li>
+        <li><a href="https://www.transitionalhousing.org/li/or_97330_oxford-house-leias-haven">Leias Haven House (Recovery Based Women's Housing)</a></li>
+        <li><a href="https://www.transitionalhousing.org/li/milestonesfamilyrecoveryprogramwomensresidential">Milestones (Family Recovery Based Women's Housing)</a></li>
+      </ul>
+  </section>
+
+  <section id="medical">
+    <h2>Medical Services</h2>
+    <ul>
+      <li><a href="https://www.vinamoses.org/aid">Vina Moses</a></li>
+      <li><a href="https://communityoutreachinc.org/health/free-medical-clinics/">Community Outreach Inc</a></li>
+      <li><a href="https://ihntogether.org/more-services/care-coordination/">Intercommunity Health Network - CCO</a></li>
+      <li><a href="https://www.oregon.gov/oha/hsd/ohp/pages/index.aspx">OHP/Medicaid</a></li>
+    </ul>
+  </section>
+
+  <section id="addiction">
+    <h2>Addiction Assistance</h2>
+    <ul>
+      <li><a href="https://lbana.org/meetings/">AA/NA</a></li>
+      <li><a href="https://www.kwilforchrist.com/events1/events/event/celebrate-recovery-corvallis/">Celebrate Recovery</a></li>
+      <li><a href="https://calvarycorvallis.org/break-every-chain">Break Every Chain</a></li>
+      <li><a href="https://www.unstuckoregon.com/home">Unstuck Oregon</a></li>
+      <li><a href="https://my.idealoption.org/addiction-treatment/">Ideal Option</a></li>
+      <li><a href="https://acmecounseling.com/">ACME</a></li>
+      <li><a href="https://milestonesrecovery.com/">Milestones</a></li>
+      
+      
+    </ul>
+  </section>
+  
+  <section id="education">
+    <h2>Educational Support</h2>
+    <ul>
+      <li><a href="https://www.lblesd.k12.or.us/homeschool/high-school-students/ged-option-program/">Linn-Benton-Lincoln GED Prep (16-17 year olds)</a></li>
+      <li><a href="https://www.linnbenton.edu/GED">Linn-Benton Community College GED Prep (18+)</a></li>
+    </ul>
+  </section>
+  
+  <section id="vocation">
+    <h2>Vocational Services</h2>
+    <ul>
+      <li><a href="https://www.oregon.gov/odhs/inclusive-career-advancement/pages/default.aspx">ICAP</a></li>
+      <li><a href="https://www.oregon.gov/odhs/vr/Pages/clients.aspx">Oregon Department of Human Services Vocational Rehab</a></li>
+    </ul>
+  </section>
+
+  <section id="transportation">
+    <h2>Transportation Assistance</h2>
+    <ul>
+      <li><a href="https://corvallistransit.com/">Corvallis Transit System</a></li>
+      <li><a href="https://ridethebat.com/">Benton Area Transit</a></li>
+      <li><a href="https://taketheloop.com/">Linn-Benton Bus Loop</a></li>
+      <li><a href="https://ridetocare.com/">Ride to Care</a></li>
+      <li><a href="https://pacificsource.com/medicaid/get-care/get-ride">PacificSource</a></li>
+    </ul>
+  </section>
+
+  <section id="utilities">
+    <h2>Ulilities Assistance</h2>
+    <ul>
+      <li><a href="https://www.pacificpower.net/my-account/payments/bill-payment-assistance/oregon-low-income-discount-program.html">Pacific Power</a></li>
+    </ul>
+  </section>
+
+  <section id="volunteer">
+    <h2>Help your community!</h2>
+    <ul>
+      <li><a href="https://www.corvallisoregon.gov/community/page/volunteering">City of Corvallis Opportunities</a></li>
+      <li><a href="https://www.svdp.us/get-involved/volunteer/">SVDP: St. Vincent De Paul</a></li>
+      <li><a href="https://stonesoupcorvallis.org/volunteer">Stone Soup</a></li>
+      <li><a href="https://communityservices.us/linn-benton-food-share/">Linn-Benton Food Share</a></li>
+    </ul>
+  </section>  
+
+</br>
+</br>
+  
+  <footer>
+    <p><a href="https://wlunnen.github.io/WDI/pages/contact.html">Contact</a> | &copy; 2024-<script type="text/javascript">var year = new Date();document.write(year.getFullYear());</script> All rights reserved | <a href="https://linktr.ee/quarter.puerto">Donate</a> </p>
+  </footer>
 </body>
-</html>
